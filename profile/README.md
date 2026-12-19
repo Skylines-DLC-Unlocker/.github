@@ -8,7 +8,7 @@ A universal tool for managing, activating, and installing DLC content in **Citie
 ## 🔗 Latest Release
 
 - **💾 Version 5.0.0.5** – Tool files and folders
-- **👉 [Download the Latest Release](#)**
+- **👉 [Download the Latest Release](https://github.com/Skylines-DLC-Unlocker/.github/releases)**
 
 Check the Releases page for the latest version, updates, and fixes.
 
